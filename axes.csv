@@ -1,0 +1,12 @@
+axis,pdf_coordinate_pt,label
+y grid line,309.5503,0.84
+y grid line,338.8508,0.82
+y grid line,368.1512,0.80
+y grid line,397.4517,0.78
+y grid line,426.7522,0.76
+y grid line,456.0526,0.74
+box centre x,233.0671,w/o Cross-modal temporal alignment
+box centre x,305.1267,w/o Multilingual semantic denoising
+box centre x,377.1862,w/o Semantic-numerical collaborative fusion
+box centre x,449.2458,Numerical branch only
+box centre x,521.3053,Full model (proposed method)
